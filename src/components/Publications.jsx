@@ -2,7 +2,7 @@ import React from 'react';
 
 const Publications = () => {
   return (
-    <section className="container fade-in delay-2">
+    <section id="publications" className="container fade-in delay-2">
       <h2 className="section-title">Publications</h2>
       <div className="neumorphic-element">
         <h3 style={{ fontSize: '1.3rem', marginBottom: '0.5rem' }}>
@@ -17,10 +17,10 @@ const Publications = () => {
           Vol. 13, Issue 4 (ISSN 2321-9939, Impact Factor 9.37, Google Scholar-indexed).
         </p>
         <div style={{ marginTop: '1.5rem', display: 'flex', gap: '1rem' }}>
-          <a href="#" className="neumorphic-button">
+          <a href="https://rjwave.org/ijedr/papers/IJEDR2504769.pdf" target="_blank" rel="noopener noreferrer" className="neumorphic-button">
             View Paper
           </a>
-          <a href="#" className="neumorphic-button">
+          <a href="https://rjwave.org/ijedr/certificatemanager.php?a_rid=303316" target="_blank" rel="noopener noreferrer" className="neumorphic-button">
             View Certificate
           </a>
         </div>

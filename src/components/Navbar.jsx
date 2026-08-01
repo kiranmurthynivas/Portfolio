@@ -26,6 +26,7 @@ const Navbar = () => {
           <a href="#skills" className="neumorphic-button" style={{ margin: 0, padding: '0.5rem 1rem' }}>Skills</a>
           <a href="#experience" className="neumorphic-button" style={{ margin: 0, padding: '0.5rem 1rem' }}>Experience</a>
           <a href="#projects" className="neumorphic-button" style={{ margin: 0, padding: '0.5rem 1rem' }}>Projects</a>
+          <a href="#publications" className="neumorphic-button" style={{ margin: 0, padding: '0.5rem 1rem' }}>Publications</a>
           <a href="#education" className="neumorphic-button" style={{ margin: 0, padding: '0.5rem 1rem' }}>Education</a>
         </div>
         
